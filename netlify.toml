@@ -1,0 +1,3 @@
+[build]
+  command = "composer install --no-interaction --prefer-dist && ./vendor/bin/jigsaw build production && npm install && npm run build"
+  publish = "build_production"
